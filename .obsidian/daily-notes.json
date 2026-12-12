@@ -1,3 +1,4 @@
 {
-  "folder": "01-daily"
+  "folder": "01-daily",
+  "template": "99-meta/templates/tpl-moc.md"
 }
